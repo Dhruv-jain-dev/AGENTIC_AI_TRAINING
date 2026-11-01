@@ -1,6 +1,6 @@
 # Day 14 – Building an Agentic Task Management Chat UI
 
-**Date:** 14th July 2026
+**Date:** 14 July 2026
 
 ---
 
