@@ -1,6 +1,6 @@
 # Day 16 – OpenAI Responses API and Agentic AI Function Calling
 
-**Date:** 15th July 2026
+**Date:** 15 July 2026
 
 ---
 
