@@ -1,6 +1,6 @@
 # Day 19 – Regular Expressions and Agentic AI Dashboard
 
-**Date:** 20th July 2026
+**Date:** 20 July 2026
 
 ---
 ## Overview
