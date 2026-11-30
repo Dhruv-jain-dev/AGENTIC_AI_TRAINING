@@ -6,7 +6,7 @@
 
 ## Overview
 
-The nineteenth day of the **Agentic AI with Python Training Program** focused on exploring **ElevenLabs**, an advanced AI platform for developing voice-enabled conversational agents. The session introduced the fundamentals of conversational AI, including voice interaction, agent creation, system prompts, dynamic variables, voice configuration, testing, and deployment.
+The twentieth day of the **Agentic AI with Python Training Program** focused on exploring **ElevenLabs**, an advanced AI platform for developing voice-enabled conversational agents. The session introduced the fundamentals of conversational AI, including voice interaction, agent creation, system prompts, dynamic variables, voice configuration, testing, and deployment.
 
 As part of the practical session, we developed a **Finlo Parking Ticketing System Agent**, designed to automate parking ticket booking through natural voice interactions. Additionally, our trainer assigned us to design and develop a custom AI agent of our choice. For this assignment, I created a **Meeting Scheduler Agent**, which helps users schedule meetings efficiently using voice-based conversations.
 
